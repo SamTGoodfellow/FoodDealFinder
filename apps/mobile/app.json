@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "FoodDealFinder",
+    "slug": "fooddealfinder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "fooddealfinder",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f97316"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "FoodDealFinder uses your location to find deals near you."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f97316"
+      },
+      "package": "com.fooddealfinder.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.fooddealfinder.app",
+      "supportsTablet": true
+    }
+  }
+}
